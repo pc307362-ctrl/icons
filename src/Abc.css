@@ -1,0 +1,13 @@
+.a {
+    height: 250px;
+    width: 200px;
+    border: 2px solid black;
+}
+.b {
+    text-align: center;
+}
+#pooja {
+    width: 180px;
+    background-color: rgb(42, 107, 181);
+    color: white;
+}
